@@ -1,0 +1,14 @@
+services:
+  rosbag1_to_rosbag2:
+    build: .
+    image: rosbag1_to_rosbag2:latest
+    container_name: rosbag1_to_rosbag2
+    environment:
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - .:/app
+      - /usr/local/fastdata2/rellis_3d/raw_rellis_bags:/rosbags1
+      - /usr/local/fastdata2/rellis_3d/raw_rellis_mcap:/rosbags2
+    tty: true
+    command: ["/bin/bash"]   
+    restart: "no"

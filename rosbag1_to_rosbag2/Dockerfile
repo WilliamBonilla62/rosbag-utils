@@ -11,5 +11,5 @@ COPY . /app
 WORKDIR /app
 
 # Set the default command to bash
-CMD ["python", "rosbag1_to_rosbag2.py"]
-# CMD ["/bin/bash"]
+#CMD ["python", "rosbag1_to_rosbag2.py"]
+CMD ["/bin/bash"]
